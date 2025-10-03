@@ -41,6 +41,4 @@ if CodeEncode == True:
 else:
     print("Decoded  message is ", decoding(message))
 
-# List = ["My", "name", "is", "Jitu"]
-# encoding(List)
 
