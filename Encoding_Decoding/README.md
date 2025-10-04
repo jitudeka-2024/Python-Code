@@ -13,7 +13,7 @@ This program provides a simple yet effective way to encode and decode text messa
 - **Smart Word Processing**: Handles words of different lengths differently
 - **Random Character Generation**: Uses random ASCII characters for enhanced obfuscation
 
-## 🔧 How It Works
+🔧 How It Works
 
 ### Encoding Algorithm:
 - **For words with 3 or more characters**:\
@@ -30,9 +30,3 @@ This program provides a simple yet effective way to encode and decode text messa
 - **For shorter words**:
   - Reverses the string
 
-## 📦 Installation
-
-1. Clone the repository:
-```bash
-git clone https://github.com/your-username/Python-Code.git
-cd Python-Code/Encoding_Decoding
